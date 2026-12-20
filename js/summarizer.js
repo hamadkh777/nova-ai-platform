@@ -1,4 +1,5 @@
 
+
 async function summarizeText() {
 
     let text = document.getElementById("inputText").value.trim();
@@ -16,12 +17,13 @@ async function summarizeText() {
 
     try {
 
-        let response = await fetch("/summarize", {
+        let response = await fetch("/.netlify/functions/ai", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
+                tool: "summarize",
                 text: text
             })
         });
