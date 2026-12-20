@@ -41,12 +41,13 @@ Do not assume anything that is not mentioned.
     message.textContent = "";
 
     try {
-        let response = await fetch("/generate-email", {
+        let response = await fetch("/.netlify/functions/ai", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
+                tool: "generate-email",
                 details: prompt
             })
         });
