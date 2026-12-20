@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA | Professional Email Writer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="paraphraser-page">
+
+    <nav class="para-nav">
+        <a href="index.html" class="para-logo">NOVA<span>.</span></a>
+        <a href="index.html" class="back-home">← Dashboard</a>
+    </nav>
+
+    <main class="para-main">
+
+        <div class="para-hero">
+            <span class="para-tag">✦ NOVA WRITING STUDIO</span>
+            <h1>Professional <span>Email Writer.</span></h1>
+            <p>Craft clear, polished and professional emails for every situation.</p>
+        </div>
+
+        <section class="para-workspace email-workspace">
+
+            <div class="para-panel-head">
+                <h3>Compose Your Email</h3>
+                <span>EMAIL SETTINGS</span>
+            </div>
+
+            <label>Who are you writing to?</label>
+            <input type="text" id="recipient"
+            placeholder="e.g. Professor, Manager, Client">
+
+            <label>What is your email about?</label>
+            <input type="text" id="subject"
+            placeholder="Enter your email subject">
+
+            <label>Email Purpose</label>
+            <select id="purpose">
+                <option value="General">General Email</option>
+                <option value="Request">Request</option>
+                <option value="Application">Application</option>
+                <option value="Complaint">Complaint</option>
+                <option value="Follow-up">Follow-up</option>
+                <option value="Apology">Apology</option>
+                <option value="Thank You">Thank You</option>
+                <option value="Meeting">Meeting Request</option>
+            </select>
+
+            <label>Writing Tone</label>
+            <select id="tone">
+                <option value="Professional">Professional</option>
+                <option value="Formal">Formal</option>
+                <option value="Friendly">Friendly</option>
+                <option value="Polite">Polite</option>
+                <option value="Confident">Confident</option>
+            </select>
+
+            <label>Email Length</label>
+            <select id="length">
+                <option value="Short">Short</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="Detailed">Detailed</option>
+            </select>
+
+            <label>Your Main Points</label>
+            <textarea id="details"
+            placeholder="Explain what you want to communicate. Add all important information here..."></textarea>
+
+            <label>Your Name / Signature</label>
+            <input type="text" id="sender"
+            placeholder="Enter your name">
+
+            <div class="summary-buttons">
+                <button onclick="generateEmail()">
+                    ✦ Generate Professional Email
+                </button>
+                <button class="clear-btn" onclick="clearEmail()">
+                    Clear
+                </button>
+            </div>
+
+            <div class="para-panel-head email-output-heading">
+                <h3>Your Generated Email</h3>
+                <span>OUTPUT</span>
+            </div>
+
+            <div id="emailOutput">
+                Your professional email will appear here...
+            </div>
+
+            <div class="email-output-actions">
+                <button class="copy-btn" onclick="copyEmail()">
+                    Copy Email
+                </button>
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/email-writer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - AI Text Paraphraser</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <header>
+        <div class="logo">NOVA.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">AI Tools</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>AI Text <span>Paraphraser</span></h1>
+        <p>Rewrite your text with different words while keeping its original meaning.</p>
+    </section>
+
+    <section class="summarizer-box">
+
+        <h2>Enter Your Text</h2>
+
+        <textarea id="inputText"
+        placeholder="Enter your text here..."></textarea>
+
+        <div class="summary-buttons">
+            <button class="btn" onclick="paraphraseText()">
+                Paraphrase Text
+            </button>
+
+            <button class="clear-btn" onclick="clearText()">
+                Clear
+            </button>
+        </div>
+
+        <h2>Paraphrased Text</h2>
+
+        <div id="outputText">
+            Your paraphrased text will appear here...
+        </div>
+
+        <button class="btn copy-btn" onclick="copyText()">
+            Copy Text
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+    <footer>
+        © 2026 NOVA AI Tools Platform
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="js/paraphraser.js"></script>
+
+</body>
+</html>

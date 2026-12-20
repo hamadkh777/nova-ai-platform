@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA - AI Code Explainer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <header>
+        <div class="logo">NOVA.</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">AI Tools</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>AI Code <span>Explainer</span></h1>
+        <p>Understand programming code in simple words.</p>
+    </section>
+
+    <section class="summarizer-box">
+
+        <h2>Enter Your Code</h2>
+
+        <textarea id="inputText"
+        placeholder="Paste your C++, Python, JavaScript or other code here..."></textarea>
+
+        <div class="summary-buttons">
+
+            <button class="btn" onclick="explainCode()">
+                Explain Code
+            </button>
+
+            <button class="clear-btn" onclick="clearCode()">
+                Clear
+            </button>
+
+        </div>
+
+        <h2>Code Explanation</h2>
+
+        <div id="outputText">
+            Your code explanation will appear here...
+        </div>
+
+        <button class="btn copy-btn" onclick="copyCode()">
+            Copy Explanation
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+    <footer>
+        © 2026 NOVA AI Tools Platform
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="js/code-explainer.js"></script>
+
+</body>
+</html>
