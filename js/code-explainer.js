@@ -16,12 +16,13 @@ async function explainCode() {
 
     try {
 
-        let response = await fetch("/explain-code", {
+        let response = await fetch("/.netlify/functions/ai", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
+                tool: "explain-code",
                 text: text
             })
         });
