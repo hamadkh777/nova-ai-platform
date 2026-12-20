@@ -16,12 +16,13 @@ async function paraphraseText() {
 
     try {
 
-        let response = await fetch("/paraphrase", {
+        let response = await fetch("/.netlify/functions/ai", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
+                tool: "paraphrase",
                 text: text
             })
         });
